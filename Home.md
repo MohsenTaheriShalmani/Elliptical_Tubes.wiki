@@ -10,7 +10,8 @@ The ETRep package provides a framework for modeling, transforming, and analyzing
 * **Package:** `ETRep`
 * **Maintainer:** [[Mohsen Taheri Shalmani](https://orcid.org/0000-0003-4044-8507)](https://orcid.org/0000-0003-4044-8507)
 * **CRAN Release:** [[CRAN Page](https://cran.r-project.org/package=ETRep)](https://cran.r-project.org/package=ETRep)
-* **GitHub:** [Elliptical\_Tubes](https://github.com/MohsenTaheriShalmani/[Elliptical_Tubes](https://github.com/MohsenTaheriShalmani/Elliptical_Tubes))
+
+* **GitHub:** [[Elliptical\_Tubes](https://github.com/MohsenTaheriShalmani/Elliptical_Tubes)](https://github.com/MohsenTaheriShalmani/Elliptical_Tubes)
 
 ---
 

@@ -1,15 +1,14 @@
 ### ETRep: Elliptical Tube Representation under the Relative Curvature Condition
 
-Welcome to the ETRep package wiki! This package provides a framework for modeling, transforming, and analyzing **elliptical tubes** (ETReps) under the **Relative Curvature Condition (RCC)**. It is designed for use in biological shape analysis and related geometric modeling applications.
+Welcome to the ETRep package wiki!
+The ETRep package provides a framework for modeling, transforming, and analyzing **elliptical tubes** (ETReps) under the **Relative Curvature Condition (RCC)**. It is designed for use in shape analysis of elliptical tubes and related geometric modeling applications.
 
 ---
 
 ## Overview
 
 * **Package:** `ETRep`
-* **Current Version:** 1.2.0
 * **Maintainer:** [[Mohsen Taheri Shalmani](https://orcid.org/0000-0003-4044-8507)](https://orcid.org/0000-0003-4044-8507)
-* **License:** MIT
 * **CRAN Release:** [[CRAN Page](https://cran.r-project.org/package=ETRep)](https://cran.r-project.org/package=ETRep)
 * **GitHub:** [Elliptical\_Tubes](https://github.com/MohsenTaheriShalmani/[Elliptical_Tubes](https://github.com/MohsenTaheriShalmani/Elliptical_Tubes))
 

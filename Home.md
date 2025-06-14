@@ -66,7 +66,9 @@ Use `tube_Surface_Mesh` to provide a quadrilateral or triangular surface mesh re
 * `plot_frames`, `plot_skeletal_sheet`, `plot_r_project`, `plot_normal_vec`
 * Color options, overlay plotting, etc.
 
-![Elliptical Tube](https://github.com/MohsenTaheriShalmani/Elliptical_Tubes/blob/main/Figures/elliptical_tube_6.png)
+<img src="https://github.com/MohsenTaheriShalmani/Elliptical_Tubes/blob/main/Figures/elliptical_tube_6.png?raw=true" width="400"/>
+
+
 
 ---
 

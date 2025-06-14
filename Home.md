@@ -1,6 +1,5 @@
-### ETRep: Elliptical Tube Representation under the Relative Curvature Condition
+### ETRep: Elliptical Tube Representation
 
-Welcome to the ETRep package wiki!
 The ETRep package provides a framework for modeling, transforming, and analyzing **elliptical tubes** (ETReps) under the **Relative Curvature Condition (RCC)**. It is designed for use in shape analysis of elliptical tubes and related geometric modeling applications.
 
 ---

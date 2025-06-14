@@ -18,10 +18,10 @@ The ETRep package provides a framework for modeling, transforming, and analyzing
 ## Key Features
 
 * Construct discrete elliptical tubes
-* Intrinsic and non-intrinsic transformations
+* Intrinsic and non-intrinsic interpolation and transformations
 * Compute intrinsic and non-intrinsic means
 * Simulate elliptical tubes based on references
-* Validate legality of tubes under RCC
+* Validate the legality of tubes under RCC
 * Extensive 3D plotting support
 
 ---
@@ -30,8 +30,6 @@ The ETRep package provides a framework for modeling, transforming, and analyzing
 
 * `tube_A`, `tube_B`: Sample elliptical tubes
 * `colon3D`: Realistic colon-shaped tube
-* `simulatedColons`: Five simulated elliptical tubes
-* `tube_Surface_Mesh`: Surface mesh representation
 
 ---
 
@@ -63,6 +61,7 @@ The ETRep package provides a framework for modeling, transforming, and analyzing
 ## Plotting
 
 Use `plot_Elliptical_Tube(...)` to visualize ETReps with customizable options:
+Use `tube_Surface_Mesh` to provide quadrilateral or triangular surface mesh representation
 
 * `plot_frames`, `plot_skeletal_sheet`, `plot_r_project`, `plot_normal_vec`
 * Color options, overlay plotting, etc.
@@ -106,4 +105,5 @@ tube <- create_Elliptical_Tube(
   connectionsLengths = rep(4, numberOfFrames),
   plotting = TRUE
 )
+tube_Surface_Mesh(tube = tube)
 ```

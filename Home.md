@@ -61,14 +61,12 @@ The ETRep package provides a framework for modeling, transforming, and analyzing
 ## Plotting
 
 Use `plot_Elliptical_Tube(...)` to visualize ETReps with customizable options:
-Use `tube_Surface_Mesh` to provide quadrilateral or triangular surface mesh representation
+Use `tube_Surface_Mesh` to provide a quadrilateral or triangular surface mesh representation
 
 * `plot_frames`, `plot_skeletal_sheet`, `plot_r_project`, `plot_normal_vec`
 * Color options, overlay plotting, etc.
 
-<p align="center">
-  <img src="Figures/elliptical_tube_6.png" alt="Fig6" width="60%"/>
-</p>
+![Elliptical Tube](https://github.com/MohsenTaheriShalmani/Elliptical_Tubes/blob/main/Figures/elliptical_tube_6.png)
 
 ---
 
